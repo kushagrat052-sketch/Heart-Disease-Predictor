@@ -14,4 +14,7 @@ This project is a Data Science application built to assist medical professionals
 3. Run the app: `streamlit run app.py`
 
 ### Team M
-* [kushagra Tripathi]
+Kushagra Tripathi
+
+
+> This project is for educational and demonstration purposes and is not a substitute for professional medical diagnosis.
